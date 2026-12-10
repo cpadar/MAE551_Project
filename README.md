@@ -69,7 +69,7 @@ This creates `data/processed/` with `train/`, `val/`, `test/`, and `manifest.csv
  
 ## Trained weights
  
-Download from the **[Releases page](link-to-release)** and place them in a `weights/` folder:
+Download from the **[Releases page](sha256:e31a507d1e2a8396ec30fce6ce18bd383cc6e573dfab08044c9934368222b907)** and place them in a `weights/` folder:
  
 - `yolo11x-cls_run1.pt`
 - `deit-s_run3.pt`
